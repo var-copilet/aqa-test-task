@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Playwright test results
+test-results/
+playwright-report/
+
+# Logs
+*.log
+
+# TypeScript build output
+dist/
+out/
+
+# Environment files
+.env
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
